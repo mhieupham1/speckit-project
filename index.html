@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="description" content="Browser-based piano learning tool with low-latency audio, offline PWA capabilities, and comprehensive accessibility features" />
+
+    <!-- PWA Meta Tags -->
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="mask-icon" href="/masked-icon.svg" color="#000000" />
+
+    <!-- Audio Optimization -->
+    <meta name="audio-context-latency" content="interactive" />
+
+    <title>Piano Learning Tool</title>
+  </head>
+  <body>
+    <div id="app" role="main" aria-label="Piano Learning Application"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Accessibility announcements -->
+    <div id="sr-announcements" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>
